@@ -1,7 +1,6 @@
-Welcome to the One wiki!
+
 # Power BI Basics!
-
-
+![Alt text](https://github.com/Monica-Getrude/One/blob/main/1694379274665.png)
 ## Overview
 
 This repository provides an introduction to Power BI, covering essential concepts, tools, and best practices for beginners.
