@@ -1,4 +1,6 @@
-# Introduction to load data into power bi
+# Number1
+# To load data in Power BI
+
 - Power BI allows users to connect to various data sources, transform data, and visualize insights. This guide demonstrates how to load data into Power BI step by step.
 ## Steps to Load Data
 1. Open Power BI
